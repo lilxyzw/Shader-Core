@@ -13,7 +13,7 @@ namespace jp.lilxyzw.shadercore
 
         public SCColorField(MaterialProperty property) : base()
         {
-            #if !UNITY_6000_4_OR_NEWER
+            #if !UNITY_2023_1_OR_NEWER
             this.Q<IMGUIContainer>().style.width = 0;
             #endif
             ((IMaterialPropertyElement)this).InitializeVisualElement(this, UpdateUI, property);
